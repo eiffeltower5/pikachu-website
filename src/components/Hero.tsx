@@ -64,9 +64,6 @@ export default function Hero() {
             <span style={{ display: "block", fontSize: "clamp(58px, 13.5vw, 210px)", ...gradientText("linear-gradient(90deg, #FFFFFF 70%, #FBE7DD 100%)") }}>PIKACHU</span>
             <span style={{ display: "block", fontSize: "clamp(46px, 9vw, 138px)", ...gradientText("linear-gradient(90deg, #FFA06A 0%, #FF7A35 55%, #FF5A14 100%)") }}>CREATIVES</span>
           </h1>
-          <p className="hx-sub" style={{ margin: "16px 0 0", fontSize: "clamp(13px, 1.1vw, 16px)", fontWeight: 700, letterSpacing: 0, lineHeight: 1.4, color: "#B5AEAF" }}>
-            CONTENT YOUR AUDIENCE CAN’T SCROLL PAST.
-          </p>
           <div className="hx-btns" style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap", marginTop: 22 }}>
             <a className="btn btn-glow" href="#contact">
               Start a project <span className="dot"><ArrowUpRight /></span>
